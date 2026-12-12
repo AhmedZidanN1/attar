@@ -1,25 +1,6 @@
 {
  "products": [
   {
-   "name": "عطر زيتي بريحة الفرمون، للرجال والنساء",
-   "cat": "perfume",
-   "sub": "زيوت عود ومسك وعطور شرقية",
-   "price_egp": 7145,
-   "price_usd": 131.69,
-   "was_egp": 0,
-   "discount": 0,
-   "rating": 0,
-   "evals": 0,
-   "sold": "",
-   "img": "assets/img/pheromone-oil-perfume-unisex.webp",
-   "sizes": [],
-   "colors": [],
-   "desc": "عطر زيتي بريحة الفرمون، للرجال والنساء — بنعرضها بصور من المنتج نفسه، وبنسألك على المقاس أو اللون اللي تحتاجه قبل ما نأكد الطلب.",
-   "mode": "hybrid",
-   "slug": "pheromone-oil-perfume-unisex",
-   "alt": "عطر زيتي بريحة الفرمون، للرجال والنساء — زيوت عود ومسك وعطور شرقية من متجر attar"
-  },
-  {
    "name": "مجموعة زيوت عطرية متنوعة للفوّاحة",
    "cat": "perfume",
    "sub": "عطور وزيوت عطرية",
@@ -151,25 +132,6 @@
    "mode": "hybrid",
    "slug": "fragrance-oils-lavender-rose-sandal",
    "alt": "زيوت عطرية: لافندر، أوكالبتوس، ورد، صندل، إكليل الجبل — زيوت عود ومسك وعطور شرقية من متجر attar"
-  },
-  {
-   "name": "زيوت عطرية: لافندر، ياسمين، أوكالبتوس",
-   "cat": "perfume",
-   "sub": "زيوت عود ومسك وعطور شرقية",
-   "price_egp": 190,
-   "price_usd": 3.5,
-   "was_egp": 0,
-   "discount": 0,
-   "rating": 0,
-   "evals": 0,
-   "sold": "",
-   "img": "assets/img/fragrance-oils-lavender-jasmine-eucalyptus.webp",
-   "sizes": [],
-   "colors": [],
-   "desc": "زيوت عطرية: لافندر، ياسمين، أوكالبتوس — من اختيارنا في عَطّار. الصور من المنتج نفسه، والسعر بالجنيه المصري، وبنأكد معاك التفاصيل والتوفر والشحن قبل تنفيذ الطلب.",
-   "mode": "hybrid",
-   "slug": "fragrance-oils-lavender-jasmine-eucalyptus",
-   "alt": "زيوت عطرية: لافندر، ياسمين، أوكالبتوس — زيوت عود ومسك وعطور شرقية من متجر attar"
   },
   {
    "name": "مجموعة زيوت مصغرة: عود، نيم، لوتس أزرق، شيح، 2 مل",
