@@ -1,0 +1,11 @@
+/* scroll-driven motion layer — attar character */
+#sprog{position:fixed;inset-inline:0;top:0;height:3px;z-index:60;background:transparent;pointer-events:none}
+#sprog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2));transform-origin:right center;transition:width .08s linear}
+[data-motion] .rv{opacity:0;transform:translate3d(0,26px,0);transition:opacity 1.1s cubic-bezier(.2,.8,.2,1),transform 1.1s cubic-bezier(.2,.8,.2,1);will-change:opacity,transform}
+[data-motion] .rv.in{opacity:1;transform:none}
+html[data-motion="4"] .card img{transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+html[data-motion="4"] .hero:before{content:"";position:absolute;inset:0;background:radial-gradient(600px 300px at 50% 0,var(--glow),transparent 70%);pointer-events:none}
+@media (prefers-reduced-motion: reduce){
+  [data-motion] .rv{opacity:1!important;transform:none!important;clip-path:none!important}
+  html[data-motion="4"] *{animation:none!important}
+}
