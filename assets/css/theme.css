@@ -1,3 +1,3 @@
 :root{--bg:#090807;--bg2:#12100c;--fg:#f7f1e6;--card:#141210;--line:rgba(255,255,255,.10);--muted:#c0b7a8;--accent:#c8a45c;--accent2:#e8cf9a;--glow:#c8a45c24;--glow2:#c8a45c3d;--radius:4px;--font:"Noto Kufi Arabic",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;--font-head:"Noto Kufi Arabic","Noto Kufi Arabic",system-ui,Tahoma,sans-serif}
 body{font-family:var(--font);line-height:1.95}
-h1,h2,h3,h4,.brand,.sec-h,.hero h1{font-family:var(--font-head);letter-spacing:.02em}
+h1,h2,h3,h4,.sec-h,.hero h1{font-family:var(--font-head);letter-spacing:.02em}
