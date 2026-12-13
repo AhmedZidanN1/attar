@@ -1,25 +1,6 @@
 {
  "products": [
   {
-   "name": "مجموعة زيوت عطرية متنوعة للفوّاحة",
-   "cat": "perfume",
-   "sub": "عطور وزيوت عطرية",
-   "price_egp": 1580,
-   "price_usd": 29.12,
-   "was_egp": 0,
-   "discount": 0,
-   "rating": 0,
-   "evals": 0,
-   "sold": "",
-   "img": "assets/img/assorted-fragrance-oil-set-diffuser.webp",
-   "sizes": [],
-   "colors": [],
-   "desc": "مجموعة زيوت عطرية متنوعة للفوّاحة — من اختيارنا في عَطّار. الصور من المنتج نفسه، والسعر بالجنيه المصري، وبنأكد معاك التفاصيل والتوفر والشحن قبل تنفيذ الطلب.",
-   "mode": "hybrid",
-   "alt": "مجموعة زيوت عطرية متنوعة للفوّاحة — عطور وزيوت عطرية من متجر attar",
-   "slug": "assorted-fragrance-oil-set-diffuser"
-  },
-  {
    "name": "زيت عطري فواكه للفنادق، 100 مل",
    "cat": "perfume",
    "sub": "عطور وزيوت عطرية",
@@ -58,25 +39,6 @@
    "slug": "cambodian-oud-sleep-oil-2ml"
   },
   {
-   "name": "زيت عطري: مسك أبيض، نسيم البحر، بودرة أطفال، فراولة",
-   "cat": "perfume",
-   "sub": "زيوت عود ومسك وعطور شرقية",
-   "price_egp": 255,
-   "price_usd": 4.7,
-   "was_egp": 0,
-   "discount": 0,
-   "rating": 0,
-   "evals": 0,
-   "sold": "",
-   "img": "assets/img/fragrance-oils-musk-sea-strawberry.webp",
-   "sizes": [],
-   "colors": [],
-   "desc": "زيت عطري: مسك أبيض، نسيم البحر، بودرة أطفال، فراولة. بنختار القطع ونعرضها بصور حقيقية، وبنأكد السعر والمقاس والتوفر معاك قبل الشحن.",
-   "mode": "hybrid",
-   "slug": "fragrance-oils-musk-sea-strawberry",
-   "alt": "زيت عطري: مسك أبيض، نسيم البحر، بودرة أطفال، فراولة — زيوت عود ومسك وعطور شرقية من متجر attar"
-  },
-  {
    "name": "عطر وودي بالحمضيات للجنسين، 100 مل",
    "cat": "perfume",
    "sub": "زيوت عود ومسك وعطور شرقية",
@@ -113,44 +75,6 @@
    "mode": "hybrid",
    "slug": "perfume-cologne-drawer-organizer",
    "alt": "منظم أدراج للعطور والكولونيا — زيوت عود ومسك وعطور شرقية من متجر attar"
-  },
-  {
-   "name": "زيوت عطرية: لافندر، أوكالبتوس، ورد، صندل، إكليل الجبل",
-   "cat": "perfume",
-   "sub": "زيوت عود ومسك وعطور شرقية",
-   "price_egp": 190,
-   "price_usd": 3.5,
-   "was_egp": 0,
-   "discount": 0,
-   "rating": 0,
-   "evals": 0,
-   "sold": "",
-   "img": "assets/img/fragrance-oils-lavender-rose-sandal.webp",
-   "sizes": [],
-   "colors": [],
-   "desc": "زيوت عطرية: لافندر، أوكالبتوس، ورد، صندل، إكليل الجبل — من اختيارنا في عَطّار. الصور من المنتج نفسه، والسعر بالجنيه المصري، وبنأكد معاك التفاصيل والتوفر والشحن قبل تنفيذ الطلب.",
-   "mode": "hybrid",
-   "slug": "fragrance-oils-lavender-rose-sandal",
-   "alt": "زيوت عطرية: لافندر، أوكالبتوس، ورد، صندل، إكليل الجبل — زيوت عود ومسك وعطور شرقية من متجر attar"
-  },
-  {
-   "name": "مجموعة زيوت مصغرة: عود، نيم، لوتس أزرق، شيح، 2 مل",
-   "cat": "perfume",
-   "sub": "زيوت عود ومسك وعطور شرقية",
-   "price_egp": 500,
-   "price_usd": 9.22,
-   "was_egp": 0,
-   "discount": 0,
-   "rating": 0,
-   "evals": 0,
-   "sold": "",
-   "img": "assets/img/mini-oils-oud-neem-lotus-2ml.webp",
-   "sizes": [],
-   "colors": [],
-   "desc": "مجموعة زيوت مصغرة: عود، نيم، لوتس أزرق، شيح، 2 مل. بنختار القطع ونعرضها بصور حقيقية، وبنأكد السعر والمقاس والتوفر معاك قبل الشحن.",
-   "mode": "hybrid",
-   "slug": "mini-oils-oud-neem-lotus-2ml",
-   "alt": "مجموعة زيوت مصغرة: عود، نيم، لوتس أزرق، شيح، 2 مل — زيوت عود ومسك وعطور شرقية من متجر attar"
   }
  ],
  "hero": [
