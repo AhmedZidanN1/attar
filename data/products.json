@@ -360,6 +360,25 @@
    "mode": "hybrid",
    "slug": "refillable-perfume-bottle",
    "alt": "زجاجة عطر قابلة لإعادة التعبئة — عطور وبخور من متجر attar"
+  },
+  {
+   "name": "صندوق خشبي بقفل معدني",
+   "cat": "home",
+   "sub": "تنظيم",
+   "price_egp": 1424,
+   "price_usd": 26.25,
+   "was_egp": 0,
+   "discount": 0,
+   "rating": 0,
+   "evals": 0,
+   "sold": "",
+   "img": "assets/img/wooden-treasure-box.webp",
+   "sizes": [],
+   "colors": [],
+   "desc": "صندوق خشبي بتشطيب عتيق وقفل معدني لحفظ الأشياء الصغيرة",
+   "mode": "hybrid",
+   "slug": "wooden-treasure-box",
+   "alt": "صندوق خشبي بقفل معدني — تنظيم من متجر attar"
   }
  ],
  "hero": [
